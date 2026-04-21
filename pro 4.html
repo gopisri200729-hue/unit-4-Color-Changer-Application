@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Color Changer</title>
+    <link rel="stylesheet" href="pro 4.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🎨 Color Changer App</h1>
+
+        <!-- Form Handling -->
+        <form id="colorForm">
+            <input type="text" id="colorInput" placeholder="Enter color name (red, blue...)" required>
+            <button type="submit">Change Color</button>
+        </form>
+
+        <br>
+
+        <button onclick="randomColor()">Random Color</button>
+        <button onclick="startAuto()">Start Auto Change</button>
+        <button onclick="stopAuto()">Stop</button>
+
+        <p id="colorCode">Current Color: White</p>
+    </div>
+
+    <script src="pro 4.js"></script>
+</body>
+</html>
